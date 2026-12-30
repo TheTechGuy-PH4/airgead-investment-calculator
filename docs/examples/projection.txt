@@ -1,0 +1,12 @@
+
+WITHOUT additional monthly deposits
+Year | Total contributed | Year-end balance | Interest this year
+   1 | $1000.00 | $1066.97 | $66.97
+   2 | $1000.00 | $1138.43 | $71.46
+   3 | $1000.00 | $1214.67 | $76.24
+
+WITH additional monthly deposits
+Year | Total contributed | Year-end balance | Interest this year
+   1 | $2200.00 | $2310.07 | $110.07
+   2 | $3400.00 | $3707.88 | $197.81
+   3 | $4600.00 | $5199.31 | $291.42

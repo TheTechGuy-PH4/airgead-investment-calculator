@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Identify both the undergraduate coursework and the later maintained edition when discussing this software."
+type: software
+title: "Airgead Investment Growth Calculator"
+authors:
+  - family-names: Hogan
+    given-names: Phillip
+version: 1.0.0
+date-released: 2026-12-30
+repository-code: "https://github.com/TheTechGuy-PH4/Airgead-Banking-Project---CS210"
+abstract: "A portable C++17 calculator comparing investment growth with and without additional monthly deposits."

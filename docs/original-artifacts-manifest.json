@@ -1,0 +1,208 @@
+{
+  "source_commit": "7dd64f3b769f72e75a9e1a195058754038154959",
+  "files": [
+    {
+      "path": ".gitignore",
+      "preserved_path": "archive/coursework/.gitignore",
+      "bytes": 6002,
+      "sha256": "9842f442b12e86b03acd67cd83923f4ffa95fb72f546b6c13ef2269d770f57e7",
+      "git_blob": "dfcfd56f444f9ae40e1082c07fe254cc547136cf"
+    },
+    {
+      "path": "CS210 - Project 2 - Airgead Banking App.cpp",
+      "preserved_path": "archive/coursework/CS210 - Project 2 - Airgead Banking App.cpp",
+      "bytes": 3185,
+      "sha256": "f6e3930097f5c01bdaf387a66ee8cb7b28aaf624c0b29698e456b72315db408e",
+      "git_blob": "9cbcc18be219b9f9244dc778fc67525115ef2145"
+    },
+    {
+      "path": "CS210 - Project 2 - Airgead Banking App.sln",
+      "preserved_path": "archive/coursework/CS210 - Project 2 - Airgead Banking App.sln",
+      "bytes": 1498,
+      "sha256": "4482e652ead237e4c1b7376569ded087721220ee2374c9fe76c7afcf18068112",
+      "git_blob": "7c46c387bf31793f7c39379ecf1a056525958ef8"
+    },
+    {
+      "path": "CS210 - Project 2 - Airgead Banking App.vcxproj",
+      "preserved_path": "archive/coursework/CS210 - Project 2 - Airgead Banking App.vcxproj",
+      "bytes": 7463,
+      "sha256": "96b34a97dda0511bc76d3c5de4992f7a12c78ab7682b33d3996d5bc3cc47cbda",
+      "git_blob": "0dd6216425e812a61ec142ac3e4cbf61d5903dae"
+    },
+    {
+      "path": "CS210 - Project 2 - Airgead Banking App.vcxproj.filters",
+      "preserved_path": "archive/coursework/CS210 - Project 2 - Airgead Banking App.vcxproj.filters",
+      "bytes": 1439,
+      "sha256": "7d50cd18709f35479fa890393d904017ee436dacb8774faa41db3e4cdc49c2b0",
+      "git_blob": "90c74024c51d301dcaed8fe5388c68d1cf5f2f95"
+    },
+    {
+      "path": "CS210 - Project 2 - Airgead Banking App.vcxproj.user",
+      "preserved_path": "archive/coursework/CS210 - Project 2 - Airgead Banking App.vcxproj.user",
+      "bytes": 168,
+      "sha256": "c06a75b13f855a94d46616796e024c52b499f8f92cf00ccb571ddbc6ff574676",
+      "git_blob": "0f14913f3c72094bb7b1e695e153ade04b17d5b0"
+    },
+    {
+      "path": "Debug/CS210 - .230acc66.tlog/CL.command.1.tlog",
+      "preserved_path": "archive/coursework/Debug/CS210 - .230acc66.tlog/CL.command.1.tlog",
+      "bytes": 2860,
+      "sha256": "f41a97c6a76cbb20e4904acdd27e4c5d362a07ae6009698a6388796c771fcb39",
+      "git_blob": "467a89459df0ab954ca6407872423c8af540c768"
+    },
+    {
+      "path": "Debug/CS210 - .230acc66.tlog/CL.read.1.tlog",
+      "preserved_path": "archive/coursework/Debug/CS210 - .230acc66.tlog/CL.read.1.tlog",
+      "bytes": 41546,
+      "sha256": "04cec9760c4c32b870bc5ab89f12344127deb39c0874ee2113bc5267906f172a",
+      "git_blob": "f2d2a9344fe852e07016bf8d5035f422918ed2e6"
+    },
+    {
+      "path": "Debug/CS210 - .230acc66.tlog/CL.write.1.tlog",
+      "preserved_path": "archive/coursework/Debug/CS210 - .230acc66.tlog/CL.write.1.tlog",
+      "bytes": 5498,
+      "sha256": "26a55019edd19537e61d9d2747ff9c9c44abec86ae783baab83d797feaf1e3f9",
+      "git_blob": "44cc9e85de29a6d44d4efe5d4829292d2016d6a5"
+    },
+    {
+      "path": "Debug/CS210 - .230acc66.tlog/CS210 - Project 2 - Airgead Banking App.lastbuildstate",
+      "preserved_path": "archive/coursework/Debug/CS210 - .230acc66.tlog/CS210 - Project 2 - Airgead Banking App.lastbuildstate",
+      "bytes": 211,
+      "sha256": "f04c4e4bd1c31fbd1c32bcb9659fe413e591baf9fef90a48d2bd54719ee7a0b1",
+      "git_blob": "762462c1cbd21074254e932a7051e83d81e1f7de"
+    },
+    {
+      "path": "Debug/CS210 - .230acc66.tlog/link.command.1.tlog",
+      "preserved_path": "archive/coursework/Debug/CS210 - .230acc66.tlog/link.command.1.tlog",
+      "bytes": 2352,
+      "sha256": "f43304ebe8a740bd988a81e9ce450451d47a1cd1615ebeaa27f7cca9e60ca6cd",
+      "git_blob": "6fb006659f7ab605c7b9d030e9f0020f270451cf"
+    },
+    {
+      "path": "Debug/CS210 - .230acc66.tlog/link.read.1.tlog",
+      "preserved_path": "archive/coursework/Debug/CS210 - .230acc66.tlog/link.read.1.tlog",
+      "bytes": 4378,
+      "sha256": "068a32d3bdc4b6b2bff287486268b425fd793e1b3399c27c4c717cd45ce7c0c1",
+      "git_blob": "b12688d69719e36d2af3abf0b131f58d628c84d7"
+    },
+    {
+      "path": "Debug/CS210 - .230acc66.tlog/link.write.1.tlog",
+      "preserved_path": "archive/coursework/Debug/CS210 - .230acc66.tlog/link.write.1.tlog",
+      "bytes": 1468,
+      "sha256": "c3ed904f3f843ff4887060f7c52681f315062e0f63a92e8370287c3373f9a4f4",
+      "git_blob": "aa0b673b8faa0c8bf5876b87d7e810ff9d17a038"
+    },
+    {
+      "path": "Debug/CS210 - Project 2 - Airgead Banking App.exe",
+      "preserved_path": "archive/coursework/Debug/CS210 - Project 2 - Airgead Banking App.exe",
+      "bytes": 81920,
+      "sha256": "f033c71c4342237e1be80b6cd771e8591a01d57ef25b5b3ac5f436079e1957a5",
+      "git_blob": "819f49fc00466e0c03d370a8bb64f2cc73c1e6da"
+    },
+    {
+      "path": "Debug/CS210 - Project 2 - Airgead Banking App.exe.recipe",
+      "preserved_path": "archive/coursework/Debug/CS210 - Project 2 - Airgead Banking App.exe.recipe",
+      "bytes": 372,
+      "sha256": "b304744a0f5eab1182b8e148f240ea213ae3c77b88c8edbe597ddeec71e6ce31",
+      "git_blob": "48a8f57c808787f4ef563cb5cba43ae3de1b8aba"
+    },
+    {
+      "path": "Debug/CS210 - Project 2 - Airgead Banking App.ilk",
+      "preserved_path": "archive/coursework/Debug/CS210 - Project 2 - Airgead Banking App.ilk",
+      "bytes": 825608,
+      "sha256": "2b1522ac65339b284a3330636a887949b26d167a62aefa5a33cd78c70c45d73b",
+      "git_blob": "7977cc8e6185a05b6f8ecad4ad79c771c8c5abdf"
+    },
+    {
+      "path": "Debug/CS210 - Project 2 - Airgead Banking App.log",
+      "preserved_path": "archive/coursework/Debug/CS210 - Project 2 - Airgead Banking App.log",
+      "bytes": 286,
+      "sha256": "afe95e829d6ba0ec2a6fafa7ca34f9005c22aafc355848636278c9d0641e9892",
+      "git_blob": "d8069d4370cd0dda3f411556b6e68effd898ae56"
+    },
+    {
+      "path": "Debug/CS210 - Project 2 - Airgead Banking App.obj",
+      "preserved_path": "archive/coursework/Debug/CS210 - Project 2 - Airgead Banking App.obj",
+      "bytes": 168506,
+      "sha256": "dc400190a9a9323caeace29a0f960732b4c415e9d8401b7bef7ff943d51c298d",
+      "git_blob": "1d23130e901830b59bd48c02fe34357a902a3092"
+    },
+    {
+      "path": "Debug/CS210 - Project 2 - Airgead Banking App.pdb",
+      "preserved_path": "archive/coursework/Debug/CS210 - Project 2 - Airgead Banking App.pdb",
+      "bytes": 864256,
+      "sha256": "4ab4c66ad5026f7f0000c63fe8f9cb99655c0ac95969e23701f2245184d6b6ac",
+      "git_blob": "7c6b94b843d138421f852215b966817391acb0c9"
+    },
+    {
+      "path": "Debug/CS210 - Project 2 - Airgead Banking App.vcxproj.FileListAbsolute.txt",
+      "preserved_path": "archive/coursework/Debug/CS210 - Project 2 - Airgead Banking App.vcxproj.FileListAbsolute.txt",
+      "bytes": 262,
+      "sha256": "519dfd7627c8d46e3e0dc310ac55209b5f8d98f70559955820ab19db37286467",
+      "git_blob": "668f969c842bc92715d71414a6fdd77b768c4309"
+    },
+    {
+      "path": "Debug/YCIs.obj",
+      "preserved_path": "archive/coursework/Debug/YCIs.obj",
+      "bytes": 869,
+      "sha256": "6fb253069871d6ce2175c20d86584027aef631a2a55bc5bbeb9b4fe8ba137dd2",
+      "git_blob": "5195f5b054f7fbe0e153d6dbe6cbfca08ac5b995"
+    },
+    {
+      "path": "Debug/YearlyCompoundInterest.obj",
+      "preserved_path": "archive/coursework/Debug/YearlyCompoundInterest.obj",
+      "bytes": 82140,
+      "sha256": "4ab51566e949b3593dce5519c04fad71c10ca76c5bda14fd55a9da788ca84dfe",
+      "git_blob": "a96ba4f538c6b45c090455f3b83ca71c4b38cd32"
+    },
+    {
+      "path": "Debug/vc142.idb",
+      "preserved_path": "archive/coursework/Debug/vc142.idb",
+      "bytes": 289792,
+      "sha256": "f31fc0548b55f07506b8f00b571891335e5c20f926ba731bd641ef3c3f43ef3b",
+      "git_blob": "488225ea50c9364b4e92d63369f032de710d89b3"
+    },
+    {
+      "path": "Debug/vc142.pdb",
+      "preserved_path": "archive/coursework/Debug/vc142.pdb",
+      "bytes": 552960,
+      "sha256": "5ad519f92b5d8ddbe7525e569dea28dc3d3ac9ff42633d2d05e49aa333bbc645",
+      "git_blob": "9a7f57170d67cc1efcd05ec52e6afe6e16f12aab"
+    },
+    {
+      "path": "README.md",
+      "preserved_path": "archive/coursework/README.md",
+      "bytes": 33,
+      "sha256": "c120e19d4708d0acb95bf371880876c344e5063892ca79db39172c4f84238dd2",
+      "git_blob": "459060118163d1b129d8a90f1920c1588c16061d"
+    },
+    {
+      "path": "YCIs.cpp",
+      "preserved_path": "archive/coursework/YCIs.cpp",
+      "bytes": 4383,
+      "sha256": "54169e20d11c2d51823e2f38adc1865b0b55adb044482945173fb4d768061008",
+      "git_blob": "81ba808003940a3a0bd7128428c8090aed75d123"
+    },
+    {
+      "path": "YCIs.h",
+      "preserved_path": "archive/coursework/YCIs.h",
+      "bytes": 368,
+      "sha256": "a3c799e4f85608d41bd4d1c37b062e79d70a69baebdc88b921b71497a5cb2cce",
+      "git_blob": "71d5186d24bb8d8d45838dc097d2c08a850e5eda"
+    },
+    {
+      "path": "YearlyCompoundInterest.cpp",
+      "preserved_path": "archive/coursework/YearlyCompoundInterest.cpp",
+      "bytes": 4526,
+      "sha256": "64e5a1cd5bc9bbb3fbb2d2d04d6dac263b7fa1b97a72609ab2eb6c6e305e43f1",
+      "git_blob": "b3bed8037e6fb12a1b3f1a912280338b845ff198"
+    },
+    {
+      "path": "YearlyCompoundInterest.h",
+      "preserved_path": "archive/coursework/YearlyCompoundInterest.h",
+      "bytes": 794,
+      "sha256": "567bca45d4ff85a55bc5be4f3be5ae1fb6ff9a7c2d49f744763427e124b135e9",
+      "git_blob": "3f9df02cc8bf31770078e18998fe539c20061f6c"
+    }
+  ]
+}
