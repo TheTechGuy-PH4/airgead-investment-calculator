@@ -58,3 +58,5 @@ python3 scripts/audit_originals.py
 All **29 original files**, including Visual Studio projects and historical build artifacts, remain byte-identical in [`archive/coursework/`](archive/coursework/). The maintained build compiles from `src/` and does not use those old binaries.
 
 [Audit findings](docs/AUDIT_FINDINGS.md) · [Calculation reference](docs/CALCULATION.md) · [Validation](docs/VALIDATION.md) · [Class-to-maintained changes](docs/CLASS_TO_MAINTAINED_CHANGES.md)
+
+Verified on Linux and Windows: [passing GitHub Actions run](https://github.com/TheTechGuy-PH4/Airgead-Banking-Project---CS210/actions/runs/52804847945).

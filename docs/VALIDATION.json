@@ -1,0 +1,22 @@
+{
+  "name": "Airgead-Banking-Project---CS210",
+  "tested_commit": "b4690d03bae9588f67f9635d098709c33b91c069",
+  "workflow_run_id": 52804847945,
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 163451338412,
+      "name": "build (windows-latest)",
+      "conclusion": "success"
+    },
+    {
+      "id": 163451339010,
+      "name": "build (ubuntu-latest)",
+      "conclusion": "success"
+    }
+  ],
+  "original_files_verified": 29,
+  "scope": "Maintained build and behavior, not a historical original-runtime reproduction.",
+  "ctest_entries_per_platform": 2,
+  "python_cli_scenarios_per_platform": 6
+}

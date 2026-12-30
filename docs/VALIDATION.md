@@ -7,3 +7,11 @@ Preservation verification compares all archived byte counts and SHA-256 hashes a
 ## Local result — 2026-12-30
 
 Local verification: GCC 14.2.0 Release build passed with warnings treated as errors. Both CTest entries passed: an independent closed-form/numerical regression suite and six Python end-to-end CLI scenarios. The original-file audit passed for all 29 artifacts. Text and CSV examples were captured from the maintained executable.
+
+## Completed remote validation
+
+[GitHub Actions run 52804847945](https://github.com/TheTechGuy-PH4/Airgead-Banking-Project---CS210/actions/runs/52804847945) passed on both Linux and Windows against maintained commit `b4690d03bae9588f67f9635d098709c33b91c069`. Original byte preservation, build and behavioral checks passed on both platforms.
+
+Each platform passed both CTest entries: the C++ library regression suite and six Python CLI scenarios. Tests remain active in Release builds; the C++ check helper does not depend on disabled `assert` statements.
+
+The initial Windows inventory comparison failed because native path separators differed from the manifest. The script was corrected to use POSIX-form paths; no archived file bytes were changed. Follow-up documentation-only commits retain the validated application source.
